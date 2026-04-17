@@ -11,7 +11,7 @@ sources:
 word_count: 150
 written_at: "2026-04-17T08:00:00+00:00"
 published_at: "2026-04-17T09:00:00+00:00"
-canonical: "https://f1-news.example.com/article/template-team-news"
+canonical: "https://89d311a5d1.apps.osaas.io/article/template-team-news"
 ---
 
 > This is a **template article**. No real hiring move is being reported.

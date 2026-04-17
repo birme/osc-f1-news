@@ -11,7 +11,7 @@ sources:
 word_count: 175
 written_at: "2026-04-16T14:00:00+00:00"
 published_at: "2026-04-16T15:00:00+00:00"
-canonical: "https://f1-news.example.com/article/template-regulation-change"
+canonical: "https://89d311a5d1.apps.osaas.io/article/template-regulation-change"
 ---
 
 > This is a **template article**. No real FIA communication is being reported here.

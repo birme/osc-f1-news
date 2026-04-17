@@ -11,7 +11,7 @@ sources:
 word_count: 180
 written_at: "2026-04-14T19:30:00+00:00"
 published_at: "2026-04-14T20:15:00+00:00"
-canonical: "https://f1-news.example.com/article/template-race-recap"
+canonical: "https://89d311a5d1.apps.osaas.io/article/template-race-recap"
 ---
 
 > This is a **template article**. Its purpose is to show how a real race-recap story will render — headline, dek, body, quote, source list. No real event is being reported.

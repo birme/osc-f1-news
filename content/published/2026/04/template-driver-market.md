@@ -12,7 +12,7 @@ sources:
 word_count: 160
 written_at: "2026-04-15T11:00:00+00:00"
 published_at: "2026-04-15T12:00:00+00:00"
-canonical: "https://f1-news.example.com/article/template-driver-market"
+canonical: "https://89d311a5d1.apps.osaas.io/article/template-driver-market"
 ---
 
 > This is a **template article**. No real contract or driver movement is being reported.
