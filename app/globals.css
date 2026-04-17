@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light dark;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  @apply bg-white text-neutral-900 dark:bg-neutral-950 dark:text-neutral-100;
+}
+
+.prose-body {
+  @apply max-w-[65ch] leading-relaxed;
+}
+
+.prose-body h1,
+.prose-body h2,
+.prose-body h3 {
+  @apply font-semibold mt-8 mb-3;
+}
+
+.prose-body h2 {
+  @apply text-2xl;
+}
+
+.prose-body h3 {
+  @apply text-xl;
+}
+
+.prose-body p {
+  @apply my-4;
+}
+
+.prose-body a {
+  @apply underline underline-offset-2 decoration-neutral-400 hover:decoration-neutral-900 dark:hover:decoration-neutral-100;
+}
+
+.prose-body ul,
+.prose-body ol {
+  @apply my-4 pl-6 list-disc;
+}
+
+.prose-body ol {
+  @apply list-decimal;
+}
+
+.prose-body blockquote {
+  @apply border-l-4 border-neutral-300 dark:border-neutral-700 pl-4 italic my-6;
+}
+
+.prose-body code {
+  @apply bg-neutral-100 dark:bg-neutral-800 px-1 py-0.5 rounded text-sm;
+}
+
+.prose-body pre {
+  @apply bg-neutral-100 dark:bg-neutral-900 p-4 rounded overflow-x-auto my-6;
+}
+
+.prose-body pre code {
+  @apply bg-transparent p-0;
+}
