@@ -10,7 +10,7 @@ sources:
 word_count: 120
 written_at: "2026-04-17T09:00:00+00:00"
 published_at: "2026-04-17T10:00:00+00:00"
-canonical: "https://89d311a5d1.apps.osaas.io/article/example-welcome"
+canonical: "https://f1news.apps.osaas.io/article/example-welcome"
 ---
 
 This is a **placeholder** article. It exists only so the static export has at least one article route to render while the editorial pipeline is being wired up.

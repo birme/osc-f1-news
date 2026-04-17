@@ -11,7 +11,7 @@ sources:
 word_count: 200
 written_at: "2026-04-16T09:45:00+00:00"
 published_at: "2026-04-16T10:30:00+00:00"
-canonical: "https://89d311a5d1.apps.osaas.io/article/template-technical-update"
+canonical: "https://f1news.apps.osaas.io/article/template-technical-update"
 ---
 
 > This is a **template article**. No real upgrade package is being described.
